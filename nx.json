@@ -31,7 +31,8 @@
     "production": [
       "default",
       "!{projectRoot}/eslint.config.mjs",
-      "!{projectRoot}/**/?(*.)+test.[jt]s?(x)?(.snap)",
+      "!{projectRoot}/vitest.config.mts",
+      "!{projectRoot}/**/*.test.ts",
       "!{projectRoot}/tsconfig.test.json"
     ]
   },
