@@ -1,3 +1,5 @@
+import * as jsoncParser from 'jsonc-eslint-parser';
+
 import baseConfig from '../../eslint.config.mjs';
 
 export default [
@@ -5,7 +7,7 @@ export default [
   {
     files: ['**/package.json'],
     languageOptions: {
-      parser: await import('jsonc-eslint-parser'),
+      parser: jsoncParser,
     },
     rules: {
       '@nx/dependency-checks': [
@@ -16,8 +18,5 @@ export default [
         },
       ],
     },
-  },
-  {
-    ignores: ['**/out-tsc'],
   },
 ];
