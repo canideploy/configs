@@ -30,7 +30,7 @@
     "@canideploy/secretlint-config": "workspace:*",
     "@commitlint/types": "catalog:",
     "@eslint/js": "^10.0.1",
-    "@nx/eslint": "^22.5.3",
+    "@nx/eslint": "^22.6.4",
     "@nx/eslint-plugin": "^22.5.3",
     "@nx/js": "^22.5.3",
     "@nx/vitest": "^22.5.3",
