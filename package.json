@@ -31,7 +31,7 @@
     "@commitlint/types": "catalog:",
     "@eslint/js": "^10.0.1",
     "@nx/eslint": "^22.5.3",
-    "@nx/eslint-plugin": "^22.5.3",
+    "@nx/eslint-plugin": "^22.6.4",
     "@nx/js": "^22.5.3",
     "@nx/vitest": "^22.5.3",
     "@swc-node/register": "^1.11.1",
